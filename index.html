@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaSkill — стоит ли создавать собственный отдел продаж</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="brand"><span class="brand-mark">N</span><span>NovaSkill</span><span class="brand-note">Лендинг-отчёт · июнь–август 2026</span></div>
+<button type="button" class="btn btn-primary btn-small" data-open-rec>Показать рекомендацию</button>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<p class="eyebrow">Условная EdTech-компания · онлайн-программы через вебинары · отдел работает 7 дней в неделю</p>
+<h1>Стоит ли переводить продажи из аутсорсинга в собственную команду?</h1>
+<p class="hero-text">Поток обращений за лето почти удвоился, а первое касание сейчас занимает медианно 8 часов 40 минут. Этот отчёт показывает динамику, воронку и расчёт штата — решение можно считать за 30–40 секунд, а детали проверить интерактивно.</p>
+<div class="hero-actions">
+<button type="button" class="btn btn-primary" data-open-rec>Показать рекомендацию</button>
+<a class="btn btn-ghost" href="#staff">Смотреть расчёт штата</a>
+</div>
+<div class="hero-kpis">
+<article class="kpi-card"><p class="kpi-label">Август: тёплых контактов в день</p><p class="kpi-value">176</p><p class="kpi-note">+91% к июню (92 в день)</p></article>
+<article class="kpi-card"><p class="kpi-label">Поток вечером</p><p class="kpi-value">64%</p><p class="kpi-note">контактов — с 18:30 до 22:30</p></article>
+<article class="kpi-card kpi-alert"><p class="kpi-label">Медиана первого касания</p><p class="kpi-value">8 ч 40 мин</p><p class="kpi-note">ответ за 15 минут получают только 6%</p></article>
+<article class="kpi-card kpi-accent"><p class="kpi-label">Нужно менеджеров в смене</p><p class="kpi-value">7</p><p class="kpi-note">48 полезных часов ÷ 7 часов смена</p></article>
+</div>
+</div>
+</section>
+<section class="section" id="dynamics">
+<div class="container">
+<div class="section-head">
+<div><p class="section-tag">01 · Поток обращений</p><h2>За лето поток вырос почти вдвое</h2><p class="section-text">Переключайте период — KPI, график и расчёт воронки в день изменятся.</p></div>
+<div class="segmented" role="group" aria-label="Период наблюдения">
+<button type="button" class="segment" data-period-btn="june" aria-pressed="false">Июнь</button>
+<button type="button" class="segment" data-period-btn="july" aria-pressed="false">Июль</button>
+<button type="button" class="segment is-active" data-period-btn="august" aria-pressed="true">Август</button>
+</div>
+</div>
+<div class="dynamic-grid">
+<div>
+<div class="kpi-grid">
+<article class="stat-card"><p class="stat-label">Новых тёплых контактов в день</p><p class="stat-value" id="kpiWarm">176</p><p class="stat-delta" id="kpiWarmDelta"></p></article>
+<article class="stat-card"><p class="stat-label">Горячих заявок в день</p><p class="stat-value" id="kpiHot">18</p><p class="stat-delta" id="kpiHotDelta"></p></article>
+<article class="stat-card"><p class="stat-label">1 горячая заявка на тёплых</p><p class="stat-value" id="kpiRatio">9,8</p><p class="stat-delta">тёплых контакта приходится на одну горячую</p></article>
+<article class="stat-card"><p class="stat-label">Доля горячих заявок</p><p class="stat-value" id="kpiHotShare">10,2%</p><p class="stat-delta" id="kpiPeriodNote"></p></article>
+</div>
+<div class="chart-card">
+<div class="chart-legend"><span><span class="legend-dot warm"></span>Тёплые контакты в день</span><span><span class="legend-dot hot"></span>Горячие заявки в день</span></div>
+<div class="chart" id="flowChart">
+<div class="chart-col" data-chart-month="june"><div class="bars"><div class="bar bar-warm" style="--h:52%"><span>92</span></div><div class="bar bar-hot" style="--h:14%"><span>9</span></div></div><span class="chart-label">Июнь</span></div>
+<div class="chart-col" data-chart-month="july"><div class="bars"><div class="bar bar-warm" style="--h:72%"><span>127</span></div><div class="bar bar-hot" style="--h:20%"><span>14</span></div></div><span class="chart-label">Июль</span></div>
+<div class="chart-col is-active" data-chart-month="august"><div class="bars"><div class="bar bar-warm" style="--h:100%"><span>176</span></div><div class="bar bar-hot" style="--h:26%"><span>18</span></div></div><span class="chart-label">Август</span></div>
+</div>
+<p class="chart-note">Выделен выбранный месяц. Горячие заявки показаны в том же масштабе, поэтому их столбики ниже тёплых.</p>
+</div>
+</div>
+<aside class="peak-card">
+<p class="peak-tag">Дни живого запуска</p>
+<p class="peak-value">420</p>
+<p class="peak-text">новых контактов в день в среднем в дни запуска</p>
+<ul class="peak-list">
+<li><strong>690</strong> — максимальный пик новых контактов за день</li>
+<li><strong>86</strong> — пиковое количество горячих заявок за день</li>
+<li><strong>2 дня</strong> — обычно длится пиковая нагрузка запуска</li>
+</ul>
+<p class="peak-note">Обычный август даёт 176 тёплых в день, то есть запуск — это нагрузка в 2,4 раза выше обычной, а максимум — почти в 4 раза.</p>
+</aside>
+</div>
+</div>
+</section>
+<section class="section section-alt" id="speed">
+<div class="container">
+<p class="section-tag">02 · Время и скорость</p>
+<h2>Проблема не только в объёме, а во времени ответа</h2>
+<p class="section-text section-text-wide">Большая часть потока приходит вечером, а первое касание в медиане занимает 8 часов 40 минут. Именно в вечернее окно теряется темп обработки сразу после обращения контакта.</p>
+<div class="speed-grid">
+<article class="time-card"><p class="time-value">64%</p><p class="time-label">контактов приходит с 18:30 до 22:30</p></article>
+<article class="time-card"><p class="time-value">7 дней</p><p class="time-label">в неделю отдел обрабатывает заявки</p></article>
+<article class="time-card"><p class="time-value">2 дня</p><p class="time-label">обычно длится пиковая нагрузка запуска</p></article>
+</div>
+<div class="kpi-grid kpi-grid-wide">
+<article class="stat-card stat-card-alert"><p class="stat-label">Медиана первого касания</p><p class="stat-value">8 ч 40 мин</p><p class="stat-delta">текущая скорость обработки</p></article>
+<article class="stat-card"><p class="stat-label">Ответ за 15 минут</p><p class="stat-value">6%</p><p class="stat-delta">получают ответ так быстро</p></article>
+<article class="stat-card"><p class="stat-label">Ответ за 3 рабочих часа</p><p class="stat-value">34%</p><p class="stat-delta">успевают получить ответ в этот срок</p></article>
+<article class="stat-card"><p class="stat-label">Сначала отвечает только автоматика</p><p class="stat-value">65%</p><p class="stat-delta">входящих сообщений; человек подключается позже или не подключается</p></article>
+</div>
+</div>
+</section>
+<section class="section" id="funnel">
+<div class="container">
+<div class="section-head">
+<div><p class="section-tag">03 · Воронка</p><h2>От первого контакта до полной оплаты</h2><p class="section-text" id="funnelNote">Из 100 тёплых контактов полностью оплачивают за 14 дней 7 человек.</p></div>
+<div class="segmented" role="group" aria-label="Тип входящего потока">
+<button type="button" class="segment is-active" data-funnel-btn="warm" aria-pressed="true">Тёплые контакты</button>
+<button type="button" class="segment" data-funnel-btn="hot" aria-pressed="false">Горячие заявки</button>
+</div>
+</div>
+<div class="funnel-card">
+<div id="funnelStages"></div>
+<p class="funnel-footnote" id="funnelPerDay">В день для выбранного периода значения пересчитываются автоматически.</p>
+</div>
+</div>
+</section>
+<section class="section section-alt" id="staff">
+<div class="container">
+<p class="section-tag">04 · Команда и штат</p>
+<h2>Расчёт собственного отдела</h2>
+<p class="section-text section-text-wide">Текущий поток требует около 48 часов полезной работы в день. Один менеджер даёт около 7 полезных часов за смену, а отдел работает семь дней в неделю.</p>
+<div class="formula-grid">
+<article class="formula-card"><p class="formula-value">48 ч</p><p class="formula-label">полезной работы нужно каждый день</p></article>
+<article class="formula-card"><p class="formula-value">48 ÷ 7 = 6,9</p><p class="formula-label">менеджера в смене по расчёту</p></article>
+<article class="formula-card formula-card-main"><p class="formula-value">7</p><p class="formula-label">менеджеров планировать в смене ежедневно</p></article>
+<article class="formula-card"><p class="formula-value">10</p><p class="formula-label">базовый штат при графике 5/2: 336 ÷ 35 = 9,6</p></article>
+<article class="formula-card"><p class="formula-value">12</p><p class="formula-label">с резервом +20%: 10 × 1,2 = 12</p></article>
+</div>
+<div class="staff-grid">
+<div class="staff-card">
+<h3>Что делает подрядчик сейчас</h3>
+<dl class="load-list">
+<div><dt>Менеджеров в штате подрядчика</dt><dd>12</dd></div>
+<div><dt>Среднее количество менеджеров в смене</dt><dd>9,2</dd></div>
+<div><dt>Попыток звонка на менеджера в день</dt><dd>96</dd></div>
+<div><dt>Сообщений на менеджера в день</dt><dd>118</dd></div>
+<div><dt>Телефон полностью, включая гудки</dt><dd>128 мин в день</dd></div>
+<div><dt>Зафиксированная активность</dt><dd>6,2 часа на менеджера в день</dd></div>
+</dl>
+<p class="staff-note">В смене у подрядчика в среднем 9,2 человека — выше расчётных 7. Поэтому собственная команда даст эффект только при другом распределении смен: под вечерний пик и с контролем первого касания.</p>
+</div>
+<div class="staff-card scenario-card" id="scenarioCard">
+<h3>Сценарий: менеджеров в смене</h3>
+<p class="scenario-text">Двигайте ползунок — нагрузка на одного человека и статус пересчитаются при неизменном потоке.</p>
+<div class="scenario-top"><p class="scenario-value"><span id="shiftValue">7</span> <span class="scenario-unit">в смене</span></p><p class="status-badge status-balance" id="shiftStatus">Баланс</p></div>
+<label class="range-label" for="shiftRange">Менеджеров в смене: <span id="shiftRangeValue">7</span></label>
+<input type="range" id="shiftRange" min="4" max="14" step="1" value="7" aria-label="Количество менеджеров в смене">
+<div class="range-marks"><span>4 · дефицит</span><span>7–8 · баланс</span><span>9+ · резерв</span></div>
+<div class="scenario-metrics">
+<div><p class="scenario-metric-value" id="loadHours">6,9 ч</p><p class="scenario-metric-label">полезной работы на менеджера в день</p></div>
+<div><p class="scenario-metric-value" id="loadCalls">126</p><p class="scenario-metric-label">попыток звонка на менеджера в день</p></div>
+<div><p class="scenario-metric-value" id="loadMessages">155</p><p class="scenario-metric-label">сообщений на менеджера в день</p></div>
+<div><p class="scenario-metric-value" id="loadPhone">168 мин</p><p class="scenario-metric-label">телефона на менеджера в день</p></div>
+</div>
+<p class="scenario-hint" id="shiftHint">Расчётная потребность — 6,9 менеджера в смене, поэтому 7 человек дают баланс без запаса на пики.</p>
+</div>
+</div>
+<p class="assumptions">Допущения расчёта: отдел работает 7 дней в неделю; график 5/2 у каждого сотрудника закрывается ротацией выходных; резерв +20% на отпуска, болезни и пики запусков — расчётное допущение, а не данные задания. Контроль по исходным 6 сменам в неделю: 336 ÷ 42 = 8 сотрудников.</p>
+</div>
+</section>
+<section class="section recommendation" id="recommendation">
+<div class="container">
+<p class="section-tag section-tag-light">05 · Управленческий вывод</p>
+<h2>Переходить — да. Но не копировать текущие смены</h2>
+<p class="recommendation-text">Поток вырос с 92 до 176 тёплых контактов в день, при этом медианное первое касание у подрядчика — 8 часов 40 минут, а 64% потока приходит вечером с 18:30 до 22:30. Собственная команда нужна не ради самой численности, а ради управляемого вечернего покрытия, 7-дневной ротации и контроля скорости первого касания.</p>
+<div class="recommendation-grid">
+<article class="rec-card"><h3>Штат</h3><p class="rec-value">7 <span>в смене</span></p><p>Минимум по расчёту: 10 сотрудников при графике 5/2 и <strong>12 с резервом</strong> на отпуска, болезни и двухдневные пики запусков.</p></article>
+<article class="rec-card"><h3>Смены</h3><p class="rec-value">18:30–22:30</p><p>Основную мощность ставить на вечерний пик, а не распределять равномерно по дню. На дни запуска планировать усиленные смены под поток до 420–690 контактов.</p></article>
+<article class="rec-card"><h3>Контроль</h3><p class="rec-value">Первое касание</p><p>Фиксировать время первого касания как главный показатель смены и отдельно отслеживать долю ответов за 15 минут и за 3 рабочих часа.</p></article>
+</div>
+<button type="button" class="btn btn-light" data-open-rec>Показать рекомендацию</button>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer-inner">
+<p><strong>NovaSkill</strong> · условные данные из тестового задания за июнь–август 2026 года</p>
+<p>Источники данных: условные CRM, телефония и платформа курса. Финансовые показатели в задании отсутствуют, поэтому вывод сделан по потоку, скорости и расчёту штата.</p>
+</div>
+</footer>
+<div class="modal-overlay" id="recModal" hidden>
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="recModalTitle">
+<button type="button" class="modal-close" id="closeRec" aria-label="Закрыть рекомендацию">×</button>
+<p class="section-tag">Рекомендация</p>
+<h3 id="recModalTitle">Переходить к собственной команде — да, с вечерним акцентом</h3>
+<p>Поток за лето вырос почти вдвое — с 92 до 176 тёплых контактов в день, а медианное первое касание сейчас занимает 8 часов 40 минут при том, что 64% контактов приходит с 18:30 до 22:30 и в 65% входящих сообщений сначала отвечает только автоматика.</p>
+<p>Расчётная потребность текущего потока — 7 менеджеров в смене ежедневно: базовый штат при графике 5/2 — 10 человек, а с резервом +20% на отпуска, болезни и пики запусков — 12 человек.</p>
+<p>Собранную команду нужно ставить прежде всего на вечерний пик и двухдневные запуски, с ротацией для работы 7 дней в неделю и контролем времени первого касания — иначе численность без изменения смен проблему скорости не решит.</p>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
